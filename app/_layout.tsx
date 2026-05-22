@@ -1,17 +1,15 @@
 import { Stack } from "expo-router";
 
 export default function RootLayout() {
-  return <Stack>
-		
-		{/* À ajouter */}
-    <Stack.Screen 
-	    name="index"
-	    options={{
-        title: "Accueil",
-        headerTitleAlign: "center"
-      }} 
-    />    
-    {/* /À ajouter */}
-    
-  </Stack>;
-}    
+  return (
+    <Stack>
+      <Stack.Screen
+        name="bases/layout"
+        options={{
+          title: "Mise en page",
+          headerTitleAlign: "center",
+        }}
+      />
+    </Stack>
+  );
+}

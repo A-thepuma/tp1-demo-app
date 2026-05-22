@@ -1,6 +1,6 @@
 import { AppButton } from "@/lib/components/app-button";
-import { Stack, useRouter } from "expo-router";
-import { ScrollView, View, Text, StyleSheet } from "react-native";
+import { useRouter } from "expo-router";
+import { ScrollView, StyleSheet, Text, View } from "react-native";
 
 export default function IndexScreen() {
   const router = useRouter();
