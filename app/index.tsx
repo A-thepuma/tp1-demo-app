@@ -10,8 +10,8 @@ export default function IndexScreen() {
       {/* Bases */}
       <View style={styles.section}>
         <Text style={styles.sectionTitle}>
-	        Bases
-	      </Text>
+          Navigation
+        </Text>
 
         <AppButton
           label='Composants de base'
@@ -28,6 +28,29 @@ export default function IndexScreen() {
           onPress={() => router.push('/bases/layout')}
         />
       </View>
+
+      <AppButton
+        label='Stack'
+        onPress={() => router.push('../nav/stack')}
+      />
+
+      <AppButton
+        label='Not found'
+        onPress={() => router.push(
+          // @ts-ignore
+          '/nav/un-chemin-qui-existe-pas'
+        )}
+      />
+
+      <AppButton
+        label='Modales'
+        onPress={() => router.push('../nav/modals')}
+      />
+
+      <AppButton
+        label='Tabs'
+        onPress={() => router.push('../nav/tabs')}
+      />
     </ScrollView>
   );
 }

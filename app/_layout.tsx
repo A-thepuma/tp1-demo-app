@@ -10,6 +10,9 @@ export default function RootLayout() {
           headerTitleAlign: "center",
         }}
       />
+
     </Stack>
+
+    
   );
 }
